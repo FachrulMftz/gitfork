@@ -31,5 +31,3 @@ Thumbs.db
 .env.staging
 
 .env
-.env.*
-!.env.example
